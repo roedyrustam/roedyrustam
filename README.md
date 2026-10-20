@@ -13,7 +13,7 @@
   <a href="https://github.com/roedyrustam?tab=followers"><img src="https://img.shields.io/github/followers/roedyrustam?label=Followers&style=for-the-badge&color=2563EB&logo=github" alt="Followers"></a>
   <a href="https://github.com/roedyrustam?tab=repositories"><img src="https://img.shields.io/badge/Repos-80%2B-0ea5e9?style=for-the-badge&logo=git&logoColor=white" alt="Repositories"></a>
   <a href="https://www.npmjs.com/~roedyrustam"><img src="https://img.shields.io/badge/NPM-Packages-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM Packages"></a>
-  <img src="https://komarev.com/ghpvc/?username=roedyrustam&color=8b5cf6&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
+ 
 </p>
 
 ---
