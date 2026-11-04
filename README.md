@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/roedyrustam">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Creator+of+vibes-plug+(112%2B+%E2%AD%90)+%7C+171+Universal+AI+Skills;%F0%9F%A4%96+Autonomous+Agent+Swarm+%26+MCP+Architect;%E2%9A%99%EF%B8%8F+Core+Contributor+to+hol-guard%2C+xerj+%26+AI+Toolchains;%E2%98%95+Innovator+in+Specialty+Coffee+Tech+(SCA+2025+CVA);%F0%9F%9A%80+High-Performance+Rust%2C+TypeScript+%26+Python+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Creator+of+vibes-plug+(119%2B+%E2%AD%90)+%7C+178+Universal+AI+Skills;%F0%9F%A4%96+Autonomous+Agent+Swarm+%26+MCP+Architect;%E2%9A%99%EF%B8%8F+Core+Contributor+to+hol-guard%2C+xerj+%26+AI+Toolchains;%E2%98%95+Innovator+in+Specialty+Coffee+Tech+(SCA+2025+CVA);%F0%9F%9A%80+High-Performance+Rust%2C+TypeScript+%26+Python+Systems" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
   <a href="https://github.com/roedyrustam?tab=followers"><img src="https://img.shields.io/github/followers/roedyrustam?label=Followers&style=for-the-badge&color=2563EB&logo=github" alt="Followers"></a>
   <a href="https://github.com/roedyrustam?tab=repositories"><img src="https://img.shields.io/badge/Repos-125%2B-0ea5e9?style=for-the-badge&logo=git&logoColor=white" alt="Repositories"></a>
   <a href="https://www.npmjs.com/~roedyrustam"><img src="https://img.shields.io/badge/NPM-Packages-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM Packages"></a>
-  <a href="https://github.com/roedyrustam/vibes-plug"><img src="https://img.shields.io/badge/vibes--plug-112%2B%20%E2%AD%90-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="vibes-plug stars"></a>
+  <a href="https://github.com/roedyrustam/vibes-plug"><img src="https://img.shields.io/badge/vibes--plug-119%2B%20%E2%AD%90-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="vibes-plug stars"></a>
 </p>
 
 ---
@@ -32,7 +32,7 @@ My work bridges frontier AI reasoning models with battle-tested production softw
  ╚══════════════════════════════════════════════════════════════════════════╝
 ```
 
-- 🔭 **Flagship Work**: Author and conductor of **[vibes-plug](https://github.com/roedyrustam/vibes-plug)** (Universal Multi-Agent Swarm with 171 modular skills) & **[dev-flow-timer](https://github.com/roedyrustam/dev-flow-timer)** (high-productivity pacing & ergonomic flow timer).
+- 🔭 **Flagship Work**: Author and conductor of **[vibes-plug](https://github.com/roedyrustam/vibes-plug)** (Universal Multi-Agent Swarm with 178 modular skills) & **[dev-flow-timer](https://github.com/roedyrustam/dev-flow-timer)** (high-productivity pacing & ergonomic flow timer).
 - 🛠️ **Open Source Ecosystem**: Contributor to **[hol-guard](https://github.com/hashgraph-online/hol-guard)** (runtime harness adapter for Antigravity IDE), **[xerj](https://github.com/xerj-org/xerj)** (native systems resource probes & cross-platform test harness), and **[modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance-src)**.
 - 💡 **Core Focus**: Autonomous Multi-Agent Swarms, Model Context Protocol (MCP v1.x), Deterministic KV-Cache Prefix Pinning, Zero-Slop Engineering, and Rust/TypeScript System Internals.
 - ☕ **Domain Innovation**: Modernizing coffee quality standards with **[CuppingNotes](https://cuppingnotes.online)** (implementing SCA 2025 Coffee Value Assessment) and **BeansHub** (roastery ERP).
@@ -53,9 +53,9 @@ My work bridges frontier AI reasoning models with battle-tested production softw
         <a href="https://github.com/roedyrustam/vibes-plug/network/members"><img src="https://img.shields.io/github/forks/roedyrustam/vibes-plug?style=flat-square&color=3B82F6&logo=github" alt="Forks"></a>
         <a href="https://www.npmjs.com/package/vibes-plug"><img src="https://img.shields.io/npm/v/vibes-plug?style=flat-square&color=CB3837&logo=npm" alt="npm"></a>
       </p>
-      <p><b>The Universal Multi-Agent Swarm Conductor</b> with 171 specialized skills for Google Antigravity, Claude Code, Cursor, and OpenAI Codex. Features dynamic model cascading, deterministic KV-cache prefixing, embedded MCP tools, and automated Anti-Slop verification.</p>
+      <p><b>The Universal Multi-Agent Swarm Conductor</b> with 178 specialized skills for Google Antigravity, Claude Code, Cursor, and OpenAI Codex. Features dynamic model cascading, deterministic KV-cache prefixing, embedded MCP tools, and automated Anti-Slop verification.</p>
       <p>
-        <code>AI Swarm</code> • <code>Antigravity</code> • <code>Cursor</code> • <code>Claude Code</code> • <code>171 Skills</code>
+        <code>AI Swarm</code> • <code>Antigravity</code> • <code>Cursor</code> • <code>Claude Code</code> • <code>178 Skills</code>
       </p>
     </td>
     <td width="50%">
