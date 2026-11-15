@@ -20,9 +20,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
-      - name: Verify README Exists and is Valid
+      - name: Verify README Exists and Contains Required Sections
         run: |
-          test -f README.md
-          echo "Profile README is present and valid."
+          test -s README.md
+          grep -q "About Me" README.md
+          grep -q "vibes-plug" README.md
+          grep -q "cinematic-motion-engine" README.md
+          echo "Profile README is present, non-empty, and contains required sections."
