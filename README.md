@@ -2,6 +2,11 @@
 
 Software engineer based in Indonesia. I build developer tools, MCP servers, AI coding guardrails, programmatic video pipelines, and web applications.
 
+[![GitHub Followers](https://img.shields.io/github/followers/roedyrustam?label=Followers&style=flat-square&logo=github&color=24292f)](https://github.com/roedyrustam?tab=followers)
+[![vibes-plug Stars](https://img.shields.io/github/stars/roedyrustam/vibes-plug?label=vibes-plug&style=flat-square&logo=github&color=0969da)](https://github.com/roedyrustam/vibes-plug)
+[![npm downloads](https://img.shields.io/npm/dt/vibes-plug?label=npm%20downloads&style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/vibes-plug)
+[![npm profile](https://img.shields.io/badge/npm-~roedyrustam-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~roedyrustam)
+
 ---
 
 ### Selected Projects
@@ -47,10 +52,18 @@ Software engineer based in Indonesia. I build developer tools, MCP servers, AI c
 
 ### Stack
 
-- **Languages:** TypeScript, JavaScript, Rust, Python, Go, PHP
-- **Web & Graphics:** React, Next.js, Angular, Tailwind CSS, Three.js, GSAP, FFmpeg
-- **Backend & Data:** Node.js, Bun, Hono, PostgreSQL, SQLite, Supabase, Redis
-- **AI & Tooling:** Model Context Protocol (MCP), static analysis / AST tooling, CLI & editor extensions
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+Also working with Model Context Protocol (MCP), static analysis / AST tooling, Bun, Hono, Angular, Three.js, GSAP, FFmpeg, Supabase, and Redis.
 
 ---
 
