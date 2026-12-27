@@ -1,10 +1,10 @@
 # Roedy Rustam
 
-Software engineer based in Indonesia. I build developer tools, MCP servers, AI coding guardrails, programmatic video pipelines, and web applications.
+Software engineer based in Indonesia. I build developer tools, Model Context Protocol (MCP) servers, static checks for AI-assisted coding, programmatic video tooling, and web applications.
 
 [![GitHub Followers](https://img.shields.io/github/followers/roedyrustam?label=Followers&style=flat-square&logo=github&color=24292f)](https://github.com/roedyrustam?tab=followers)
-[![vibes-plug Stars](https://img.shields.io/github/stars/roedyrustam/vibes-plug?label=vibes-plug&style=flat-square&logo=github&color=0969da)](https://github.com/roedyrustam/vibes-plug)
-[![npm downloads](https://img.shields.io/npm/dt/vibes-plug?label=npm%20downloads&style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/vibes-plug)
+[![osmium Stars](https://img.shields.io/github/stars/roedyrustam/osmium?label=osmium&style=flat-square&logo=github&color=0969da)](https://github.com/roedyrustam/osmium)
+[![npm downloads](https://img.shields.io/npm/dt/vibes-plug?label=vibes-plug%20npm&style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/vibes-plug)
 [![npm profile](https://img.shields.io/badge/npm-~roedyrustam-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~roedyrustam)
 
 ---
@@ -15,38 +15,41 @@ Software engineer based in Indonesia. I build developer tools, MCP servers, AI c
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[vibes-plug](https://github.com/roedyrustam/vibes-plug)** ([docs](https://roedyrustam.github.io/vibes-plug/)) | Guardrails, executable verifiers, structural AST checks, domain skills, and a lazy-loaded MCP server for Antigravity, Cursor, Claude Code, Windsurf, and Codex. | `JavaScript` `MCP` `AST` |
-| **[sinapsai](https://github.com/roedyrustam/sinapsai)** ([npm](https://www.npmjs.com/package/sinapsai)) | Zero-dependency in-process LLM gateway for Node.js and Edge runtimes with multi-provider routing, circuit breakers, and semantic caching. | `TypeScript` `Node.js` |
-| **[agentgit](https://github.com/roedyrustam/agentgit)** | Local-first Git worktree manager and history tracker for multi-agent coding sessions. | `Rust` `SQLite` `MCP` |
+| **[osmium](https://github.com/roedyrustam/osmium)** ([docs](https://roedyrustam.github.io/osmium/) · [npm](https://www.npmjs.com/package/vibes-plug)) | Deterministic guardrails, executable verifiers, structural AST checks, and a lazy-loaded MCP server for Antigravity, Cursor, Claude Code, Windsurf, and Codex. Formerly published as `vibes-plug`. | `JavaScript` `MCP` `AST` |
+| **[cobalt](https://github.com/roedyrustam/cobalt)** | Coding-agent plugin bundling domain skills, specialist subagents, AST guardrails, executable verifiers, and an MCP server across multiple AI IDEs. | `JavaScript` `MCP` `AST` |
+| **[sinapsai](https://github.com/roedyrustam/sinapsai)** ([npm](https://www.npmjs.com/package/sinapsai)) | Zero-dependency in-process LLM gateway for Node.js and Edge runtimes with multi-provider routing, semantic caching, and MCP support. | `TypeScript` `Node.js` |
+| **[agentgit](https://github.com/roedyrustam/agentgit)** | Local-first Git worktree and session-history tool for multi-agent coding workflows. | `Rust` `SQLite` `MCP` |
+| **[ctxbridge](https://github.com/roedyrustam/ctxbridge)** | Local-first CLI and MCP server for sharing project context across AI coding tools. | `Rust` `MCP` |
 | **[realmaya](https://github.com/roedyrustam/realmaya)** | Headless browser automation library and MCP server over Chrome CDP and Firefox WebDriver BiDi. | `TypeScript` `CDP` `MCP` |
-| **[dev-flow-timer](https://github.com/roedyrustam/dev-flow-timer)** | Coding session timer (Pomodoro, Ultradian, 20-20-20 breaks) with MCP tools and Web Audio soundscapes. | `JavaScript` `MCP` `Web Audio` |
+| **[dev-flow-timer](https://github.com/roedyrustam/dev-flow-timer)** | Coding session timer (Pomodoro, ergonomic breaks) with a sidecar UI and MCP tools. | `JavaScript` `MCP` |
 | **[multi_agent_cli](https://github.com/roedyrustam/multi_agent_cli)** | Python CLI for multi-provider LLM workflows using LiteLLM, Typer, and Rich. | `Python` `LiteLLM` |
 
 **Programmatic Video & Media**
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[cinematic-motion-engine](https://github.com/roedyrustam/cinematic-motion-engine)** | Programmatic motion graphics and video engine with a storyboard compiler, TTS/audio mixing, SVG character rigging, and FFmpeg 60fps rendering. | `JavaScript` `GSAP` `Three.js` `FFmpeg` |
-| **[microdrama](https://github.com/roedyrustam/microdrama)** | Prompt, storyboard, and verification workflow for AI live-action short videos with an HTML studio board and MCP server. | `HTML` `Python` `MCP` |
+| **[cinematic-motion-engine](https://github.com/roedyrustam/cinematic-motion-engine)** | Programmatic motion graphics and video engine with a storyboard compiler, audio mixing, SVG character rigging, and FFmpeg rendering. | `JavaScript` `GSAP` `Three.js` `FFmpeg` |
+| **[microdrama](https://github.com/roedyrustam/microdrama)** | Storyboard, prompt, and verification workflow for AI short videos with a local HTML studio board and MCP server. | `HTML` `Python` `MCP` |
 
 **Payments, Public Data & Specialty Coffee**
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[doku-gemini-mcp](https://github.com/roedyrustam/doku-gemini-mcp)** | MCP server and plugin for DOKU Checkout and SNAP BI integrations (Virtual Accounts, QRIS, HMAC-SHA512 webhooks). | `TypeScript` `MCP` |
-| **[qris-dinamis](https://github.com/roedyrustam/qris-dinamis)** | EMVCo static-to-dynamic QRIS SDK, CLI, Hono REST API, and webhook engine. | `TypeScript` `Hono` `SQLite` |
-| **[API-Wilayah-2024](https://github.com/roedyrustam/API-Wilayah-2024)** | Indonesian administrative region dataset and REST API covering provinces, regencies/cities, districts, and villages. | `PHP` `REST API` |
-| **[CuppingNotes](https://cuppingnotes.online)** | Digital coffee cupping web app implementing the SCA 2025 Coffee Value Assessment (CVA) protocol. | `Angular` `TypeScript` |
+| **[doku-gemini-mcp](https://github.com/roedyrustam/doku-gemini-mcp)** | MCP server and plugin for DOKU Checkout and SNAP BI integrations (Virtual Accounts, QRIS, webhook verification). | `TypeScript` `MCP` |
+| **[qris-dinamis](https://github.com/roedyrustam/qris-dinamis)** | EMVCo static-to-dynamic QRIS SDK, CLI, Hono REST API, and HMAC-SHA256 webhook engine. | `TypeScript` `Hono` `SQLite` |
+| **[API-Wilayah-2024](https://github.com/roedyrustam/API-Wilayah-2024)** ([demo](https://apiwilayah2026.vercel.app/)) | Indonesian administrative region dataset and REST API covering provinces, regencies/cities, districts, and villages. | `PHP` `REST API` |
+| **[CuppingNotes](https://cuppingnotes.online)** | Digital coffee cupping web app implementing the SCA Coffee Value Assessment (CVA) protocol. | `Angular` `TypeScript` |
 | **[BeansHub](https://github.com/roedyrustam/beanshub1)** | Operations and inventory management tool for small-to-medium coffee roasteries. | `TypeScript` |
 
 ---
 
 ### Open Source Contributions
 
-- **[xerj-org/xerj](https://github.com/xerj-org/xerj)** — Memtable shard lock decoupling, memory watermarks, Windows RAM/RSS/disk probes, and cross-platform file locking (`Rust`).
-- **[hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard)** — Antigravity harness support, skill discovery, and Windows XDG fixes (`Rust`, `Python`).
-- **[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)** — Windows path, CRLF, and git execution fixes (`Node.js`).
-- **[adobe/skills](https://github.com/adobe/skills)** — Windows CRLF compatibility for evaluation linter scripts (`Python`).
+Merged pull requests to external repositories:
+
+- **[xerj-org/xerj](https://github.com/xerj-org/xerj)** — Native Windows RAM/RSS/disk probes, cross-platform test harness and Windows file locking support, and a Windows autoindex/search field report (`Rust`).
+- **[hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard)** — Antigravity settings and skill discovery, harness specification docs, and Windows XDG test fix.
+- **[adobe/skills](https://github.com/adobe/skills)** — Cross-platform LF line-ending enforcement via `.gitattributes`.
 
 ---
 
@@ -69,4 +72,4 @@ Also working with Model Context Protocol (MCP), static analysis / AST tooling, B
 
 ### Links
 
-[GitHub](https://github.com/roedyrustam) · [npm](https://www.npmjs.com/~roedyrustam) · [Google Developer Profile](https://g.dev/roedyrustam) · [Portfolio](https://roedyrustam.vercel.app) · [CuppingNotes](https://cuppingnotes.online)
+[GitHub](https://github.com/roedyrustam) · [npm](https://www.npmjs.com/~roedyrustam) · [Google Developer Profile](https://g.dev/roedyrustam) · [CuppingNotes](https://cuppingnotes.online)
