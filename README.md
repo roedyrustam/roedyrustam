@@ -2,10 +2,10 @@
 
 Software engineer based in Indonesia. I build developer tools, Model Context Protocol (MCP) servers, static checks for AI-assisted coding, programmatic video tooling, and web applications.
 
-[![GitHub Followers](https://img.shields.io/github/followers/roedyrustam?label=Followers&style=flat-square&logo=github&color=24292f)](https://github.com/roedyrustam?tab=followers)
-[![osmium Stars](https://img.shields.io/github/stars/roedyrustam/osmium?label=osmium&style=flat-square&logo=github&color=0969da)](https://github.com/roedyrustam/osmium)
-[![npm downloads](https://img.shields.io/npm/dt/vibes-plug?label=vibes-plug%20npm&style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/vibes-plug)
-[![npm profile](https://img.shields.io/badge/npm-~roedyrustam-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~roedyrustam)
+[![GitHub](https://img.shields.io/badge/GitHub-roedyrustam-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/roedyrustam)
+[![npm](https://img.shields.io/badge/npm-~roedyrustam-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~roedyrustam)
+[![Google Developer Profile](https://img.shields.io/badge/Google_Dev-roedyrustam-4285F4?style=flat-square&logo=google&logoColor=white)](https://g.dev/roedyrustam)
+[![osmium docs](https://img.shields.io/badge/osmium-docs-0969da?style=flat-square&logo=readthedocs&logoColor=white)](https://roedyrustam.github.io/osmium/)
 
 ---
 
